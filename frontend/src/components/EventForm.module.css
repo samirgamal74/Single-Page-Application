@@ -1,0 +1,43 @@
+.form {
+  max-width: 40rem;
+  margin: 2rem auto;
+  background: var(--color-gray-800);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.form label {
+  font-weight: bold;
+  margin-top: 1rem;
+  display: block;
+}
+
+.form input,
+.form textarea {
+  display: block;
+  width: 100%;
+  font: inherit;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid var(--color-gray-500);
+  border-radius: 8px;
+  background: var(--color-gray-900);
+  color: #fff;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+.actions button[type="button"] {
+  background-color: transparent;
+  color: var(--color-gray-300);
+}
+
+.actions button[type="button"]:hover {
+  background-color: var(--color-gray-700);
+}
